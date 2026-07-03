@@ -6,6 +6,9 @@ vim.keymap.set('n', '<C-j>', ':wincmd j<CR>')
 vim.keymap.set('n', '<C-h>', ':wincmd h<CR>')
 vim.keymap.set('n', '<C-l>', ':wincmd l<CR>')
 
+-- Directory to store the .swp files
+vim.opt.dir = "/tmp"
+
 -- enable line number and relative line numbers
 vim.opt.number = true
 vim.opt.relativenumber = true

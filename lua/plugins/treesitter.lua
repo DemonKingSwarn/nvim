@@ -1,6 +1,7 @@
 vim.pack.add({
   { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
 })
+
 ---@diagnostic disable: missing-fields
 require 'nvim-treesitter'.setup {
   ensure_installed = { 'go', 'nix', 'lua', 'json', 'html', 'markdown_inline', 'python', 'bash', 'zsh', 'just', 'yaml', 'odin' },
