@@ -27,8 +27,8 @@ vim.keymap.set({ "n", "v", "x" }, "<Leader>y", '"+y', { desc = "Yank to system c
 vim.keymap.set({ "n", "v", "x" }, "<Leader>d", '"+d', { desc = "Cut to system clipboard" })
 vim.keymap.set({ "n", "v", "x" }, "<Leader>p", '"+p', { desc = "Paste from system clipboard" })
 
-vim.keymap.set("n", "<Leader>m", function() mv("up") end, { desc = "Move line up, accel" })
-vim.keymap.set("n", "<Leader>n", function() mv("down") end, { desc = "Move line down, accel" })
+vim.keymap.set("n", "<Leader>k", function() mv("up") end, { desc = "Move line up, accel" })
+vim.keymap.set("n", "<Leader>j", function() mv("down") end, { desc = "Move line down, accel" })
 
 -- better indenting in visual mode
 vim.keymap.set("v", "<", "<gv", { desc = "Indent left and reselect" })
