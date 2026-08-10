@@ -4,6 +4,11 @@
       "rev": "3732756842a2f7e0e76a7b0487e9692072857277",
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
+    "aether.nvim": {
+      "rev": "02af9ba1ef9d6f136a6b20404d39f2a4e3857e16",
+      "src": "https://github.com/bjarneo/aether.nvim",
+      "version": "'v3'"
+    },
     "aniuwu.nvim": {
       "rev": "561d51248b5cfe58301e5c6a239492841e81a015",
       "src": "https://github.com/demonkingswarn/aniuwu.nvim"
