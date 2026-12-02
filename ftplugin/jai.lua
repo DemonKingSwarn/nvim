@@ -9,7 +9,7 @@ if SETUP_LSP then
   -- Install to path, or put the full path in cmd below
   vim.lsp.config.jails = {
     cmd = { 'jails' },
-    root_markers = { '.git', 'build.jai' },
+    root_markers = { '.git', 'build.jai', 'first.jai' },
     filetypes = { 'jai' }
   }
   vim.lsp.enable('jails')
